@@ -1,0 +1,273 @@
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mImagicaStudio[0m } [36mfrom[0m [32m"@/components/imagica-studio"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m
+  [90m3 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mHome[0m() {
+  [90m4 |[0m   [36mreturn[0m (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] Uncaught Error: ./src/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/imagica-studio'
+> 1 | import { ImagicaStudio } from "@/components/imagica-studio";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   return (
+
+Import map: aliased to relative './src/components/imagica-studio' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/app/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (Error: (./src/app/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+Error: Failed to find Server Action. This request might be from an older or newer deployment.
+Read more: https://nextjs.org/docs/messages/failed-to-find-server-action
+    at ignore-listed frames
+[browser] Uncaught ReferenceError: quickPrompts is not defined
+    at ImagicaStudio (src/components/imagica-studio.tsx:69:40)
+    at Home (src\app\page.tsx:5:5)
+  67 |
+  68 | export function ImagicaStudio({ defaultModel }: ImagicaStudioProps) {
+> 69 |   const [prompt, setPrompt] = useState(quickPrompts[0]);
+     |                                        ^
+  70 |   const [model, setModel] = useState(defaultModel);
+  71 |   const [size, setSize] = useState("1024x1024");
+  72 |   const [entries, setEntries] = useState<GenerationEntry[]>([]);
+⨯ ReferenceError: quickPrompts is not defined
+    at ImagicaStudio (src\components\imagica-studio.tsx:69:40)
+  67 |
+  68 | export function ImagicaStudio({ defaultModel }: ImagicaStudioProps) {
+> 69 |   const [prompt, setPrompt] = useState(quickPrompts[0]);
+     |                                        ^
+  70 |   const [model, setModel] = useState(defaultModel);
+  71 |   const [size, setSize] = useState("1024x1024");
+  72 |   const [entries, setEntries] = useState<GenerationEntry[]>([]); {
+  digest: '2209871585'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ ReferenceError: quickPrompts is not defined
+    at ImagicaStudio (src\components\imagica-studio.tsx:69:40)
+  67 |
+  68 | export function ImagicaStudio({ defaultModel }: ImagicaStudioProps) {
+> 69 |   const [prompt, setPrompt] = useState(quickPrompts[0]);
+     |                                        ^
+  70 |   const [model, setModel] = useState(defaultModel);
+  71 |   const [size, setSize] = useState("1024x1024");
+  72 |   const [entries, setEntries] = useState<GenerationEntry[]>([]); {
+  digest: '2209871585'
+}
+[browser] Uncaught ReferenceError: quickPrompts is not defined
+    at ImagicaStudio (src/components/imagica-studio.tsx:69:40)
+    at S.scheduleRefresh (chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:1:86461)
+    at Set.forEach (<anonymous>)
+    at Home (src\app\page.tsx:5:5)
+  67 |
+  68 | export function ImagicaStudio({ defaultModel }: ImagicaStudioProps) {
+> 69 |   const [prompt, setPrompt] = useState(quickPrompts[0]);
+     |                                        ^
+  70 |   const [model, setModel] = useState(defaultModel);
+  71 |   const [size, setSize] = useState("1024x1024");
+  72 |   const [entries, setEntries] = useState<GenerationEntry[]>([]);
+[browser] Uncaught ReferenceError: quickPrompts is not defined
+    at ImagicaStudio (src/components/imagica-studio.tsx:69:40)
+    at Home (src\app\page.tsx:5:5)
+  67 |
+  68 | export function ImagicaStudio({ defaultModel }: ImagicaStudioProps) {
+> 69 |   const [prompt, setPrompt] = useState(quickPrompts[0]);
+     |                                        ^
+  70 |   const [model, setModel] = useState(defaultModel);
+  71 |   const [size, setSize] = useState("1024x1024");
+  72 |   const [entries, setEntries] = useState<GenerationEntry[]>([]);
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
